@@ -1,0 +1,11 @@
+num_alunos = int(input("Digite a quantidade de alunos: "))
+num_monitores = int(input("Digite a quantidade de monitores: "))
+num_convidados = int(input("Digite a quantidade de convidados: "))
+total_pessoas = num_alunos + num_monitores + num_convidados
+if total_pessoas <= 100:
+    if num_convidados <= 20:
+        print("O total de pessoas pode ser acomodado e o número de convidados está dentro do limite.")
+    else:
+        print("O total de pessoas pode ser acomodado, mas o número de convidados excede o limite de 20.")
+else:
+    print("O total de pessoas excede o limite de 100 ingressos disponíveis.")
